@@ -1,0 +1,39 @@
+=== TRIP PLAN: small ===
+Vehicle capacity: 30 kg / 22 L   Parcels available: 12
+
+[1] Top of priority queue (merge sort by deadline, -priority, weight)
+    P9    -> C2   deadline  2.0h  prio 3   6kg 5L value 40
+    P4    -> C1   deadline  2.3h  prio 3   3kg 6L value 39
+    P12   -> C3   deadline  2.9h  prio 2   7kg 6L value 29
+    P1    -> C2   deadline  3.6h  prio 5   8kg 4L value 58
+    P8    -> C4   deadline  5.6h  prio 4   4kg 6L value 46
+    P11   -> C4   deadline  6.2h  prio 1   6kg 4L value 15
+    P10   -> C6   deadline  6.7h  prio 2   9kg 1L value 25
+    P6    -> C6   deadline  7.5h  prio 3   4kg 3L value 34
+
+[2] Urgent parcels reserved first (deadline <= 2.5h): ['P9', 'P4']
+[3] DP knapsack added: ['P1', 'P6', 'P5']
+    total value  DP=222  greedy-baseline=222
+    load: 30/30 kg, 22/22 L, 5 parcels, 7 left for later
+
+[4] Route candidates (length over shortest-path distances)
+    nearest_neighbor       210.09  (  1.3% above best)
+    nn + 2-opt             207.33  (  0.0% above best)
+    mst_2approx            210.09  (  1.3% above best)
+    held_karp_optimal      207.33  (  0.0% above best)
+
+[5] Final route (nearest neighbour): Depot -> C3 -> C2 -> C6 -> C1 -> Depot
+    total length 210.09   return at 7.40 h
+    Depot -> C3       6.10  via Depot-C3
+       C3 -> C2      36.74  via C3-C2
+       C2 -> C6      22.98  via C2-C6
+       C6 -> C1      91.94  via C6-C4-C1
+       C1 -> Depot   52.33  via C1-Depot
+
+[6] Loading order (first loaded = deepest = delivered last)
+    P4(C1), P6(C6), P1(C2), P9(C2), P5(C3)
+
+[7] Delivery ETAs: C3 0.20h, C2 1.53h, C6 2.39h, C1 5.56h
+    deadline misses: [('P4', 5.56)]
+
+[8] Step runtimes (ms): sorting 0.03, knapsack_dp 0.20, dijkstra 0.04, nearest_neighbor 0.02, two_opt 0.01, mst_2approx 0.02, held_karp 0.03

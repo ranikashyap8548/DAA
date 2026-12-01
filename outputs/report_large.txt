@@ -1,0 +1,54 @@
+=== TRIP PLAN: large ===
+Vehicle capacity: 120 kg / 90 L   Parcels available: 300
+
+[1] Top of priority queue (merge sort by deadline, -priority, weight)
+    P176  -> C22  deadline  1.2h  prio 3   9kg 2L value 40
+    P122  -> C7   deadline  1.2h  prio 1   1kg 6L value 20
+    P231  -> C28  deadline  1.3h  prio 1   5kg 2L value 20
+    P38   -> C2   deadline  1.3h  prio 1   6kg 7L value 20
+    P158  -> C34  deadline  1.4h  prio 4   1kg 6L value 50
+    P159  -> C14  deadline  1.4h  prio 4   5kg 4L value 50
+    P5    -> C19  deadline  1.4h  prio 4   7kg 5L value 50
+    P11   -> C33  deadline  1.5h  prio 5   4kg 4L value 60
+
+[2] Urgent parcels reserved first (deadline <= 2.5h): ['P176', 'P122', 'P231', 'P38', 'P158', 'P159', 'P5', 'P11', 'P36', 'P78']
+[3] DP knapsack added: ['P297', 'P117', 'P274', 'P96', 'P191', 'P287', 'P138', 'P12', 'P247', 'P64', 'P265', 'P79', 'P54', 'P165', 'P259', 'P143', 'P74', 'P278', 'P293', 'P121', 'P167', 'P271', 'P76', 'P68', 'P1', 'P196', 'P200']
+    total value  DP=1716  greedy-baseline=1696
+    load: 120/120 kg, 90/90 L, 37 parcels, 263 left for later
+
+[4] Route candidates (length over shortest-path distances)
+    nearest_neighbor       665.68  (  5.8% above best)
+    nn + 2-opt             629.16  (  0.0% above best)
+    mst_2approx            649.95  (  3.3% above best)
+
+[5] Final route (nearest neighbour): Depot -> C2 -> C24 -> C17 -> C10 -> C9 -> C25 -> C15 -> C34 -> C4 -> C22 -> C28 -> C31 -> C11 -> C19 -> C36 -> C33 -> C13 -> C7 -> C14 -> C12 -> Depot
+    total length 665.68   return at 24.19 h
+    Depot -> C2      18.29  via Depot-C2
+       C2 -> C24      3.09  via C2-C24
+      C24 -> C17     32.81  via C24-C37-C17
+      C17 -> C10     15.05  via C17-C10
+      C10 -> C9      18.73  via C10-C9
+       C9 -> C25      6.73  via C9-C25
+      C25 -> C15     15.62  via C25-C9-C15
+      C15 -> C34     22.07  via C15-C16-C27-C34
+      C34 -> C4     105.12  via C34-C27-C16-C9-C10-C17-C37-C35-C4
+       C4 -> C22     98.45  via C4-C35-C37-C2-Depot-C23-C22
+      C22 -> C28     15.01  via C22-C28
+      C28 -> C31      6.83  via C28-C31
+      C31 -> C11     17.55  via C31-C28-C11
+      C11 -> C19     24.19  via C11-C19
+      C19 -> C36     59.41  via C19-C31-C28-C8-C36
+      C36 -> C33     14.75  via C36-C33
+      C33 -> C13      4.19  via C33-C13
+      C13 -> C7      90.57  via C13-C36-C8-C28-C40-C7
+       C7 -> C14      3.32  via C7-C14
+      C14 -> C12     18.33  via C14-C7-C12
+      C12 -> Depot   75.57  via C12-C7-C40-C23-Depot
+
+[6] Loading order (first loaded = deepest = delivered last)
+    P76(C12), P159(C14), P122(C7), P117(C13), P79(C33), P11(C33), P74(C36), P5(C19), P165(C19), P191(C19), P271(C19), P278(C11), P36(C31), P265(C31), P12(C31), P231(C28), P176(C22), P64(C22), P121(C4), P196(C4), P96(C4), P68(C34), P247(C34), P158(C34), P167(C34), P1(C15), P54(C25), P274(C25), P78(C25), P200(C9), P287(C10), P138(C10), P297(C17), P143(C17), P293(C24), P259(C24), P38(C2)
+
+[7] Delivery ETAs: C2 0.61h, C24 0.81h, C17 2.01h, C10 2.61h, C9 3.33h, C25 3.66h, C15 4.28h, C34 5.11h, C4 8.72h, C22 12.10h, C28 12.70h, C31 13.03h, C11 13.71h, C19 14.62h, C36 16.70h, C33 17.29h, C13 17.53h, C7 20.65h, C14 20.86h, C12 21.57h
+    deadline misses: [('P176', 12.1), ('P122', 20.65), ('P231', 12.7), ('P158', 5.11), ('P159', 20.86), ('P5', 14.62), ('P11', 17.29), ('P36', 13.03), ('P78', 3.66), ('P297', 2.01), ('P117', 17.53), ('P274', 3.66), ('P96', 8.72), ('P191', 14.62), ('P12', 13.03), ('P247', 5.11), ('P64', 12.1), ('P265', 13.03), ('P79', 17.29), ('P165', 14.62), ('P74', 16.7), ('P278', 13.71), ('P121', 8.72), ('P271', 14.62), ('P76', 21.57)]
+
+[8] Step runtimes (ms): sorting 0.82, knapsack_dp 5.01, dijkstra 0.62, nearest_neighbor 0.03, two_opt 0.09, mst_2approx 0.08

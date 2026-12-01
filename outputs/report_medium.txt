@@ -1,0 +1,46 @@
+=== TRIP PLAN: medium ===
+Vehicle capacity: 80 kg / 60 L   Parcels available: 60
+
+[1] Top of priority queue (merge sort by deadline, -priority, weight)
+    P43   -> C10  deadline  1.3h  prio 3   2kg 1L value 40
+    P20   -> C11  deadline  1.3h  prio 1   6kg 7L value 20
+    P6    -> C15  deadline  1.6h  prio 1   4kg 6L value 20
+    P10   -> C1   deadline  1.6h  prio 1   7kg 6L value 20
+    P41   -> C13  deadline  1.7h  prio 4   1kg 7L value 50
+    P11   -> C6   deadline  1.9h  prio 1   3kg 2L value 20
+    P19   -> C12  deadline  2.0h  prio 2   3kg 4L value 30
+    P54   -> C12  deadline  2.1h  prio 5   2kg 5L value 59
+
+[2] Urgent parcels reserved first (deadline <= 2.5h): ['P43', 'P20', 'P6', 'P10', 'P41', 'P11', 'P46']
+[3] DP knapsack added: ['P54', 'P32', 'P36', 'P44', 'P40', 'P7', 'P28', 'P29', 'P15', 'P12', 'P57', 'P48', 'P23']
+    total value  DP=777  greedy-baseline=776
+    load: 68/80 kg, 60/60 L, 20 parcels, 40 left for later
+
+[4] Route candidates (length over shortest-path distances)
+    nearest_neighbor       510.70  ( 21.5% above best)
+    nn + 2-opt             439.84  (  4.7% above best)
+    mst_2approx            466.23  ( 11.0% above best)
+    held_karp_optimal      420.20  (  0.0% above best)
+
+[5] Final route (nearest neighbour): Depot -> C7 -> C12 -> C10 -> C6 -> C4 -> C5 -> C13 -> C1 -> C15 -> C2 -> C11 -> Depot
+    total length 510.70   return at 18.12 h
+    Depot -> C7      14.38  via Depot-C7
+       C7 -> C12     10.69  via C7-C12
+      C12 -> C10      6.38  via C12-C10
+      C10 -> C6      17.92  via C10-C6
+       C6 -> C4      21.95  via C6-C4
+       C4 -> C5      58.81  via C4-C12-Depot-C5
+       C5 -> C13     46.11  via C5-C13
+      C13 -> C1      74.87  via C13-C8-C1
+       C1 -> C15    144.77  via C1-C3-C5-Depot-C12-C10-C15
+      C15 -> C2      20.51  via C15-C2
+       C2 -> C11      7.86  via C2-C11
+      C11 -> Depot   86.45  via C11-C2-C10-C12-Depot
+
+[6] Loading order (first loaded = deepest = delivered last)
+    P20(C11), P7(C11), P57(C11), P28(C2), P32(C2), P12(C2), P6(C15), P10(C1), P36(C1), P29(C13), P41(C13), P44(C5), P15(C4), P46(C6), P23(C6), P11(C6), P43(C10), P54(C12), P48(C12), P40(C7)
+
+[7] Delivery ETAs: C7 0.48h, C12 0.94h, C10 1.25h, C6 1.95h, C4 2.78h, C5 4.84h, C13 6.47h, C1 9.07h, C15 14.00h, C2 14.78h, C11 15.14h
+    deadline misses: [('P20', 15.14), ('P6', 14.0), ('P10', 9.07), ('P41', 6.47), ('P11', 1.95), ('P32', 14.78), ('P36', 9.07), ('P44', 4.84), ('P7', 15.14), ('P28', 14.78), ('P29', 6.47), ('P12', 14.78), ('P57', 15.14)]
+
+[8] Step runtimes (ms): sorting 0.11, knapsack_dp 0.65, dijkstra 0.14, nearest_neighbor 0.02, two_opt 0.04, mst_2approx 0.04, held_karp 13.37

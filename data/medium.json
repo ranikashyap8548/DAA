@@ -1,0 +1,745 @@
+{
+ "vehicle": {
+  "max_weight": 80,
+  "max_volume": 60,
+  "speed": 30.0
+ },
+ "depot": 0,
+ "nodes": [
+  {
+   "id": 0,
+   "name": "Depot",
+   "x": 50.0,
+   "y": 50.0
+  },
+  {
+   "id": 1,
+   "name": "C1",
+   "x": 93.8,
+   "y": 93.0
+  },
+  {
+   "id": 2,
+   "name": "C2",
+   "x": 7.4,
+   "y": 10.1
+  },
+  {
+   "id": 3,
+   "name": "C3",
+   "x": 82.2,
+   "y": 72.7
+  },
+  {
+   "id": 4,
+   "name": "C4",
+   "x": 66.3,
+   "y": 31.6
+  },
+  {
+   "id": 5,
+   "name": "C5",
+   "x": 60.2,
+   "y": 60.3
+  },
+  {
+   "id": 6,
+   "name": "C6",
+   "x": 57.8,
+   "y": 17.2
+  },
+  {
+   "id": 7,
+   "name": "C7",
+   "x": 43.3,
+   "y": 39.8
+  },
+  {
+   "id": 8,
+   "name": "C8",
+   "x": 71.4,
+   "y": 97.5
+  },
+  {
+   "id": 9,
+   "name": "C9",
+   "x": 93.1,
+   "y": 54.2
+  },
+  {
+   "id": 10,
+   "name": "C10",
+   "x": 44.7,
+   "y": 27.8
+  },
+  {
+   "id": 11,
+   "name": "C11",
+   "x": 5.4,
+   "y": 4.6
+  },
+  {
+   "id": 12,
+   "name": "C12",
+   "x": 46.6,
+   "y": 32.6
+  },
+  {
+   "id": 13,
+   "name": "C13",
+   "x": 38.5,
+   "y": 87.6
+  },
+  {
+   "id": 14,
+   "name": "C14",
+   "x": 52.5,
+   "y": 55.8
+  },
+  {
+   "id": 15,
+   "name": "C15",
+   "x": 24.7,
+   "y": 4.3
+  }
+ ],
+ "edges": [
+  [
+   0,
+   5,
+   15.31
+  ],
+  [
+   0,
+   7,
+   14.38
+  ],
+  [
+   0,
+   12,
+   20.59
+  ],
+  [
+   0,
+   14,
+   7.03
+  ],
+  [
+   1,
+   3,
+   30.8
+  ],
+  [
+   1,
+   8,
+   28.95
+  ],
+  [
+   1,
+   9,
+   49.05
+  ],
+  [
+   2,
+   10,
+   51.62
+  ],
+  [
+   2,
+   11,
+   7.86
+  ],
+  [
+   2,
+   15,
+   20.51
+  ],
+  [
+   3,
+   5,
+   32.3
+  ],
+  [
+   3,
+   8,
+   31.79
+  ],
+  [
+   3,
+   9,
+   26.99
+  ],
+  [
+   4,
+   6,
+   21.95
+  ],
+  [
+   4,
+   9,
+   39.4
+  ],
+  [
+   4,
+   10,
+   26.0
+  ],
+  [
+   4,
+   12,
+   22.91
+  ],
+  [
+   5,
+   9,
+   43.2
+  ],
+  [
+   5,
+   13,
+   46.11
+  ],
+  [
+   5,
+   14,
+   9.35
+  ],
+  [
+   6,
+   10,
+   17.92
+  ],
+  [
+   6,
+   12,
+   22.31
+  ],
+  [
+   7,
+   10,
+   15.99
+  ],
+  [
+   7,
+   12,
+   10.69
+  ],
+  [
+   7,
+   14,
+   23.13
+  ],
+  [
+   8,
+   13,
+   45.92
+  ],
+  [
+   10,
+   11,
+   60.01
+  ],
+  [
+   10,
+   12,
+   6.38
+  ],
+  [
+   10,
+   15,
+   39.39
+  ],
+  [
+   11,
+   15,
+   25.27
+  ],
+  [
+   13,
+   14,
+   41.65
+  ]
+ ],
+ "parcels": [
+  {
+   "id": "P1",
+   "dest": 8,
+   "weight": 4,
+   "volume": 3,
+   "priority": 2,
+   "deadline": 10.6
+  },
+  {
+   "id": "P2",
+   "dest": 10,
+   "weight": 5,
+   "volume": 7,
+   "priority": 4,
+   "deadline": 4.4
+  },
+  {
+   "id": "P3",
+   "dest": 13,
+   "weight": 9,
+   "volume": 5,
+   "priority": 5,
+   "deadline": 6.6
+  },
+  {
+   "id": "P4",
+   "dest": 10,
+   "weight": 7,
+   "volume": 3,
+   "priority": 2,
+   "deadline": 6.4
+  },
+  {
+   "id": "P5",
+   "dest": 6,
+   "weight": 2,
+   "volume": 7,
+   "priority": 3,
+   "deadline": 9.0
+  },
+  {
+   "id": "P6",
+   "dest": 15,
+   "weight": 4,
+   "volume": 6,
+   "priority": 1,
+   "deadline": 1.6
+  },
+  {
+   "id": "P7",
+   "dest": 11,
+   "weight": 1,
+   "volume": 3,
+   "priority": 5,
+   "deadline": 3.5
+  },
+  {
+   "id": "P8",
+   "dest": 15,
+   "weight": 2,
+   "volume": 7,
+   "priority": 5,
+   "deadline": 2.5
+  },
+  {
+   "id": "P9",
+   "dest": 5,
+   "weight": 4,
+   "volume": 7,
+   "priority": 2,
+   "deadline": 11.4
+  },
+  {
+   "id": "P10",
+   "dest": 1,
+   "weight": 7,
+   "volume": 6,
+   "priority": 1,
+   "deadline": 1.6
+  },
+  {
+   "id": "P11",
+   "dest": 6,
+   "weight": 3,
+   "volume": 2,
+   "priority": 1,
+   "deadline": 1.9
+  },
+  {
+   "id": "P12",
+   "dest": 2,
+   "weight": 1,
+   "volume": 1,
+   "priority": 1,
+   "deadline": 5.1
+  },
+  {
+   "id": "P13",
+   "dest": 3,
+   "weight": 3,
+   "volume": 6,
+   "priority": 2,
+   "deadline": 6.8
+  },
+  {
+   "id": "P14",
+   "dest": 1,
+   "weight": 7,
+   "volume": 5,
+   "priority": 1,
+   "deadline": 9.7
+  },
+  {
+   "id": "P15",
+   "dest": 4,
+   "weight": 3,
+   "volume": 1,
+   "priority": 1,
+   "deadline": 4.8
+  },
+  {
+   "id": "P16",
+   "dest": 10,
+   "weight": 2,
+   "volume": 3,
+   "priority": 3,
+   "deadline": 6.4
+  },
+  {
+   "id": "P17",
+   "dest": 5,
+   "weight": 8,
+   "volume": 5,
+   "priority": 5,
+   "deadline": 9.1
+  },
+  {
+   "id": "P18",
+   "dest": 15,
+   "weight": 5,
+   "volume": 7,
+   "priority": 4,
+   "deadline": 10.5
+  },
+  {
+   "id": "P19",
+   "dest": 12,
+   "weight": 3,
+   "volume": 4,
+   "priority": 2,
+   "deadline": 2.0
+  },
+  {
+   "id": "P20",
+   "dest": 11,
+   "weight": 6,
+   "volume": 7,
+   "priority": 1,
+   "deadline": 1.3
+  },
+  {
+   "id": "P21",
+   "dest": 13,
+   "weight": 3,
+   "volume": 5,
+   "priority": 5,
+   "deadline": 9.6
+  },
+  {
+   "id": "P22",
+   "dest": 8,
+   "weight": 9,
+   "volume": 3,
+   "priority": 2,
+   "deadline": 10.6
+  },
+  {
+   "id": "P23",
+   "dest": 6,
+   "weight": 5,
+   "volume": 3,
+   "priority": 5,
+   "deadline": 11.7
+  },
+  {
+   "id": "P24",
+   "dest": 11,
+   "weight": 1,
+   "volume": 6,
+   "priority": 5,
+   "deadline": 11.5
+  },
+  {
+   "id": "P25",
+   "dest": 11,
+   "weight": 1,
+   "volume": 3,
+   "priority": 1,
+   "deadline": 2.4
+  },
+  {
+   "id": "P26",
+   "dest": 3,
+   "weight": 2,
+   "volume": 4,
+   "priority": 2,
+   "deadline": 6.6
+  },
+  {
+   "id": "P27",
+   "dest": 12,
+   "weight": 1,
+   "volume": 2,
+   "priority": 2,
+   "deadline": 8.9
+  },
+  {
+   "id": "P28",
+   "dest": 2,
+   "weight": 5,
+   "volume": 1,
+   "priority": 5,
+   "deadline": 3.5
+  },
+  {
+   "id": "P29",
+   "dest": 13,
+   "weight": 6,
+   "volume": 3,
+   "priority": 4,
+   "deadline": 4.1
+  },
+  {
+   "id": "P30",
+   "dest": 13,
+   "weight": 1,
+   "volume": 2,
+   "priority": 1,
+   "deadline": 5.2
+  },
+  {
+   "id": "P31",
+   "dest": 3,
+   "weight": 2,
+   "volume": 5,
+   "priority": 1,
+   "deadline": 3.6
+  },
+  {
+   "id": "P32",
+   "dest": 2,
+   "weight": 1,
+   "volume": 2,
+   "priority": 2,
+   "deadline": 2.2
+  },
+  {
+   "id": "P33",
+   "dest": 1,
+   "weight": 9,
+   "volume": 6,
+   "priority": 4,
+   "deadline": 6.0
+  },
+  {
+   "id": "P34",
+   "dest": 9,
+   "weight": 7,
+   "volume": 2,
+   "priority": 2,
+   "deadline": 9.0
+  },
+  {
+   "id": "P35",
+   "dest": 7,
+   "weight": 7,
+   "volume": 5,
+   "priority": 1,
+   "deadline": 7.4
+  },
+  {
+   "id": "P36",
+   "dest": 1,
+   "weight": 7,
+   "volume": 5,
+   "priority": 5,
+   "deadline": 3.0
+  },
+  {
+   "id": "P37",
+   "dest": 2,
+   "weight": 8,
+   "volume": 3,
+   "priority": 1,
+   "deadline": 6.7
+  },
+  {
+   "id": "P38",
+   "dest": 15,
+   "weight": 2,
+   "volume": 5,
+   "priority": 3,
+   "deadline": 4.2
+  },
+  {
+   "id": "P39",
+   "dest": 15,
+   "weight": 6,
+   "volume": 3,
+   "priority": 1,
+   "deadline": 10.6
+  },
+  {
+   "id": "P40",
+   "dest": 7,
+   "weight": 2,
+   "volume": 1,
+   "priority": 3,
+   "deadline": 3.2
+  },
+  {
+   "id": "P41",
+   "dest": 13,
+   "weight": 1,
+   "volume": 7,
+   "priority": 4,
+   "deadline": 1.7
+  },
+  {
+   "id": "P42",
+   "dest": 11,
+   "weight": 8,
+   "volume": 4,
+   "priority": 2,
+   "deadline": 10.8
+  },
+  {
+   "id": "P43",
+   "dest": 10,
+   "weight": 2,
+   "volume": 1,
+   "priority": 3,
+   "deadline": 1.3
+  },
+  {
+   "id": "P44",
+   "dest": 5,
+   "weight": 2,
+   "volume": 2,
+   "priority": 4,
+   "deadline": 3.1
+  },
+  {
+   "id": "P45",
+   "dest": 10,
+   "weight": 6,
+   "volume": 4,
+   "priority": 4,
+   "deadline": 2.5
+  },
+  {
+   "id": "P46",
+   "dest": 6,
+   "weight": 7,
+   "volume": 1,
+   "priority": 3,
+   "deadline": 2.3
+  },
+  {
+   "id": "P47",
+   "dest": 2,
+   "weight": 6,
+   "volume": 6,
+   "priority": 4,
+   "deadline": 11.6
+  },
+  {
+   "id": "P48",
+   "dest": 12,
+   "weight": 2,
+   "volume": 1,
+   "priority": 5,
+   "deadline": 8.3
+  },
+  {
+   "id": "P49",
+   "dest": 13,
+   "weight": 1,
+   "volume": 6,
+   "priority": 4,
+   "deadline": 4.2
+  },
+  {
+   "id": "P50",
+   "dest": 8,
+   "weight": 3,
+   "volume": 7,
+   "priority": 3,
+   "deadline": 4.0
+  },
+  {
+   "id": "P51",
+   "dest": 9,
+   "weight": 8,
+   "volume": 6,
+   "priority": 4,
+   "deadline": 11.3
+  },
+  {
+   "id": "P52",
+   "dest": 14,
+   "weight": 5,
+   "volume": 4,
+   "priority": 2,
+   "deadline": 2.7
+  },
+  {
+   "id": "P53",
+   "dest": 10,
+   "weight": 5,
+   "volume": 5,
+   "priority": 4,
+   "deadline": 8.7
+  },
+  {
+   "id": "P54",
+   "dest": 12,
+   "weight": 2,
+   "volume": 5,
+   "priority": 5,
+   "deadline": 2.1
+  },
+  {
+   "id": "P55",
+   "dest": 6,
+   "weight": 3,
+   "volume": 5,
+   "priority": 2,
+   "deadline": 9.9
+  },
+  {
+   "id": "P56",
+   "dest": 15,
+   "weight": 2,
+   "volume": 7,
+   "priority": 1,
+   "deadline": 11.0
+  },
+  {
+   "id": "P57",
+   "dest": 11,
+   "weight": 1,
+   "volume": 2,
+   "priority": 3,
+   "deadline": 5.3
+  },
+  {
+   "id": "P58",
+   "dest": 12,
+   "weight": 6,
+   "volume": 4,
+   "priority": 2,
+   "deadline": 6.8
+  },
+  {
+   "id": "P59",
+   "dest": 2,
+   "weight": 3,
+   "volume": 5,
+   "priority": 4,
+   "deadline": 2.1
+  },
+  {
+   "id": "P60",
+   "dest": 9,
+   "weight": 4,
+   "volume": 6,
+   "priority": 5,
+   "deadline": 3.8
+  }
+ ]
+}
